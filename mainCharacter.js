@@ -33,7 +33,7 @@ export function createMainCharacterMode() {
 
   // Tropical beach image for Sling-Ring portal
   const beachImg = new Image();
-  beachImg.src = "assets/tropical_beach.jpg";
+  beachImg.src = "tropical_beach.jpg";
 
   // State for active effects
   let portalOpen = false;
