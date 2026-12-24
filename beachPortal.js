@@ -20,7 +20,7 @@ export function createBeachPortalMode() {
 
   // Photorealistic generated beach image
   const beachImg = new Image();
-  beachImg.src = "assets/tropical_beach.jpg";
+  beachImg.src = "tropical_beach.jpg";
 
   // Background capture for real "disappear / cloak" effect!
   let bgCanvas = null;
